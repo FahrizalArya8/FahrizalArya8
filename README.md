@@ -10,7 +10,7 @@
 <br>
 
 <p align="center">
-  <img src="https://pbs.twimg.com/media/GASGdkPWgAEpnj_?format=jpg&name=large" width="300" alt="Animasi GIF" />
+  <img src="https://pbs.twimg.com/media/GASGdkPWgAEpnj_?format=jpg&name=large" width="1000" alt="Animasi GIF" />
 </p>
 
 <!-- Jarak pemisah Bagian 1 ke Bagian 2 -->
