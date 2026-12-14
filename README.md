@@ -6,5 +6,5 @@
   </a>
 </p>
 <p align="center">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4AYy-06BupjIdykynC0vJmBPYQJisJU11zmmI_asnBQ&s=10" width="400" alt="Animasi GIF" />
+  <img src="https://i.pinimg.com/1200x/ce/a9/29/cea9297fc76bdfee1c54452ff92a8330.jpg" width="400" alt="Animasi GIF" />
 </p>
