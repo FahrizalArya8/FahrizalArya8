@@ -24,21 +24,18 @@
 <a name="bagian-2"></a>
 <br><br>
 
-<img align="left" width="38%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh3OAdOGys07h8yDS0TMz7vY8g87hzugUtcxCZhD8AyQ&s=10" alt="Gambar 2" />
-
-<p align="center">
+<div align="center">
+  <img width="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh3OAdOGys07h8yDS0TMz7vY8g87hzugUtcxCZhD8AyQ&s=10" alt="Gambar 2" />
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=48&duration=1&pause=100000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=420&height=80&lines=Why+you+here%3F">
-    <img width="55%" src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=48&duration=1&pause=100000&color=1F2328&center=true&vCenter=true&repeat=false&width=420&height=80&lines=Why+you+here%3F" alt="Why you here?" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=44&duration=1&pause=100000&color=F0F6FC&center=true&vCenter=true&repeat=false&width=450&height=70&lines=Why+you+here%3F">
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=44&duration=1&pause=100000&color=1F2328&center=true&vCenter=true&repeat=false&width=450&height=70&lines=Why+you+here%3F" alt="Why you here?" />
   </picture>
   <br>
-  <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/Bored%2C%20Nothing%20to%20Do-brightgreen?style=flat" height="26" alt="Bored, Nothing to Do" /></a>
-  &nbsp;
-  <a href="#bagian-3"><img src="https://img.shields.io/badge/Just%20Curious-brightgreen?style=flat" height="26" alt="Just Curious" /></a>
-</p>
-
-<br clear="left" />
+  <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/Bored%2C%20Nothing%20to%20Do-brightgreen?style=flat" height="30" alt="Bored, Nothing to Do" /></a>
+  &nbsp;&nbsp;
+  <a href="#bagian-3"><img src="https://img.shields.io/badge/Just%20Curious-brightgreen?style=flat" height="30" alt="Just Curious" /></a>
+</div>
 
 <!-- Jarak pemisah Bagian 2 ke Bagian 3 -->
 <br><br><br><br><br>
@@ -75,19 +72,16 @@
 <a name="bagian-4"></a>
 <br><br>
 
-<img align="right" width="38%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHemNbP84tpdh2gv6ZQAQei6hsQWy9wZKsp-rcQ31fJA&s=10" alt="Gambar 4" />
-
-<p align="center">
+<div align="center">
+  <img width="360" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHemNbP84tpdh2gv6ZQAQei6hsQWy9wZKsp-rcQ31fJA&s=10" alt="Gambar 4" />
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=40&duration=1&pause=1&color=F0F6FC&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=130&lines=Thank+you+so+much%2C;let%27s+be+twin">
-    <img width="55%" src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=40&duration=1&pause=1&color=1F2328&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=130&lines=Thank+you+so+much%2C;let%27s+be+twin" alt="Thank you so much, let's be twin" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=40&duration=1&pause=1&color=F0F6FC&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=120&lines=Thank+you+so+much%2C;let%27s+be+twin">
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=40&duration=1&pause=1&color=1F2328&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=120&lines=Thank+you+so+much%2C;let%27s+be+twin" alt="Thank you so much, let's be twin" />
   </picture>
   <br>
   <a href="https://www.instagram.com/fhrzalary/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" height="32" alt="Instagram" /></a>
-</p>
-
-<br clear="right" />
+</div>
 
 <!-- Ruang bawah agar Bagian 4 bisa full-screen saat di-scroll -->
 <br><br><br><br><br>
